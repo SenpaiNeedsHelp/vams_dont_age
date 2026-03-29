@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crimson Night Birthday</title>
+    <meta
+      name="description"
+      content="A fully animated vampire-themed birthday celebration page with a motivational letter."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Uncial+Antiqua&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="mist mist-a"></div>
+    <div class="mist mist-b"></div>
+    <div class="moon-glow"></div>
+
+    <header class="hero">
+      <div class="hero-topline">The Crimson Celebration</div>
+      <h1 class="title">Happy Birthday, Crimson Queen</h1>
+      <p class="subtitle">
+        Tonight the castle wakes, the candles burn brighter, and your next chapter rises stronger than ever, my fearless girl.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary curse-btn" id="summonBtn">Hear Your Enemies Scream</button>
+      </div>
+      <div class="fanged-seal" aria-hidden="true">
+        <span class="seal-circle"></span>
+        <span class="seal-mark">vampires dont age</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="timeline reveal">
+        <h2>Tonight's Sacred Vows</h2>
+        <div class="timeline-grid">
+          <article>
+            <h3>Own Your Power</h3>
+            <p>
+              Every challenge is only a gate. You were built to walk through gates, not stare at them.
+            </p>
+          </article>
+          <article>
+            <h3>Keep The Fire</h3>
+            <p>
+              Let discipline be your moonlight. Quiet, consistent effort always outlives loud excuses.
+            </p>
+          </article>
+          <article>
+            <h3>Rise Again</h3>
+            <p>
+              If you ever fall, remember: even the night returns after every sunset. You can always restart.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter reveal" id="letterSection" aria-live="polite">
+        <div class="letter-head">
+          <h2>Motivational Letter For You</h2>
+          <p>Click the sealed cover. It will burn away and reveal your letter.</p>
+        </div>
+        <div
+          class="letter-envelope"
+          id="letterSeal"
+          role="button"
+          tabindex="0"
+          aria-label="Open sealed letter"
+        >
+          <span class="seal-glow"></span>
+          <span class="seal-title">Sealed Under Moonlight</span>
+          <span class="seal-sub">Click to burn the cover</span>
+        </div>
+        <article class="letter-paper" id="letterPaper">
+          <p>Dear Crimson Queen,</p>
+          <p>
+            There are hard times when you feel lonely and you do not understand anything. In those moments, please remember this: you are never truly alone.
+          </p>
+          <p>
+            I will always be here to listen to you and your tales, no matter how heavy the day feels. You do not need to pretend to be strong every second with me.
+          </p>
+          <p>
+            You are one of the strongest souls I know. Even when life gets dark, you keep moving with grace, heart, and courage. That light inside you is powerful.
+          </p>
+          <p>
+            It will get better. Step by step, breath by breath, things will soften and make sense again. Keep going, even slowly.
+          </p>
+          <p>
+            Do not lose your shine. The world needs your smile, your kindness, and your fire. I believe in you, today and always.
+          </p>
+          <p class="signature">
+            With love, loyalty, and birthday blessings,<br />
+            Your Eternal Night Companion home boi
+          </p>
+        </article>
+      </section>
+
+      <section class="final-toast reveal">
+        <h2>To Your Next Chapter</h2>
+        <p>
+          May your nights be fearless, your mornings purposeful, and your future crowned with victory.
+        </p>
+      </section>
+    </main>
+
+    <div class="bats" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div id="emberField" class="embers" aria-hidden="true"></div>
+    <audio id="bgmAudio" src="bgm.mp3" loop autoplay preload="auto" playsinline></audio>
+    <audio id="screamAudio" src="scream.mp3" preload="auto" playsinline></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
